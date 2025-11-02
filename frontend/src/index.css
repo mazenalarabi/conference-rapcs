@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg-dark: #031017;
+  --teal: #18b6b0;
+  --gold: #f6c84c;
+  --muted: #9fb3b0;
+  --card-bg: rgba(255,255,255,0.03);
+}
+
+html, body, #root { height: 100%; }
+
+body {
+  background: radial-gradient(ellipse at top left, rgba(24,182,176,0.06), transparent 20%), linear-gradient(180deg,var(--bg-dark), #02151a 90%);
+  color: #e6f7f6;
+  font-family: 'Tajawal', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.hero { padding: 56px 16px; text-align: center; }
+.hero h1 { font-size: 2.6rem; color: var(--teal); font-weight:800; line-height:1.05; }
+.hero p { color: var(--muted); margin-top:12px; }
+
+.btn-gold{ background: linear-gradient(180deg, #f7d77b, var(--gold)); color: #061016; padding: 12px 22px; border-radius: 12px; font-weight: 700; }
+
+.speaker-card{ background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius: 12px; padding: 14px; box-shadow: 0 8px 24px rgba(2,8,12,0.6); color: #e6f7f6; }
+
+.container { max-width: 1100px; margin-left: auto; margin-right: auto; }
+.section-title { color: var(--teal); font-weight:700; font-size:1.6rem; margin-bottom:12px; }
